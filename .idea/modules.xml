@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Auspify-Internship.iml" filepath="$PROJECT_DIR$/.idea/Auspify-Internship.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EmployeeManagementSystem/EmployeeManagementSystem.iml" filepath="$PROJECT_DIR$/EmployeeManagementSystem/EmployeeManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/InventoryManagementSystem/InventoryManagementSystem.iml" filepath="$PROJECT_DIR$/InventoryManagementSystem/InventoryManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LibraryManagementSystem/LibraryManagementSystem.iml" filepath="$PROJECT_DIR$/LibraryManagementSystem/LibraryManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudentManagementSystem/StudentManagementSystem.iml" filepath="$PROJECT_DIR$/StudentManagementSystem/StudentManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TaskManagementApp/TaskManagementApp.iml" filepath="$PROJECT_DIR$/TaskManagementApp/TaskManagementApp.iml" />
+    </modules>
+  </component>
+</project>
